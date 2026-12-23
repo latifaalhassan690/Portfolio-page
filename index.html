@@ -1,43 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;900&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/5cd3c2f996.js"crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/5cd3c2f996.js" crossorigin="anonymous"></script>
 </head>
-<body class=" bg-white overflow-x-hidden">
+<body class="bg-white text-slate-900 overflow-x-hidden mr-28 ml-28 shadow-xl">
 
-  <header class="bg-[#fff] border-2 border-[#f4fbff] mr-20 ml-20 shadow-lg">
-    <div class="px-6 py-4  flex items-center justify-between">
-        <div class="flex items-center gap-2 text-2xl font-bold">
-            <span class="w-8 h-8 bg-[#0578b7] text-[#fff] rounded-lg flex items-center justify-center">L</span>
-            <span>Latifa Alhassan</span>
-        </div>
+  <header class="bg-white border-b border-[#f4fbff] shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2 text-2xl font-bold">
+        <span class="w-8 h-8 bg-[#0578b7] text-white rounded-lg flex items-center justify-center">L</span>
+        <span>Latifa Alhassan</span>
+      </div>
 
       <nav class="flex gap-6 text-lg text-[#3d5d7d]">
         <a href="#" class="text-[#0578b7] font-medium">Home</a>
-        <a href="#">Services</a>
-        <a href="#">Projects</a>
-        <a href="#">Contact</a>
+        <a href="#services" class="hover:text-[#0578b7]">Services</a>
+        <a href="#projects" class="hover:text-[#0578b7]">Projects</a>
+        <a href="#contact" class="hover:text-[#0578b7]">Contact</a>
       </nav>
-     <div class="mr-14">
-      <a href="#" class="bg-[#0578b7] text-[#fff] text-sm px-4 py-2 rounded-md hover:bg-[#0578b7]">
+
+      <a href="#contact" class="bg-[#0578b7] text-white text-sm px-4 py-2 rounded-md hover:bg-[#046499]">
         Contact Me
       </a>
-      </div>
     </div>
   </header>
 
-  <section class="bg-[#f4fbff] py-16 mr-20 ml-20 shadow-lg">
-    <div class="max-w-6xl mx-auto px-6 flex gap-12 items-center">
-      <div>
-      <span class="inline-flex items-center gap-2 bg-[#fff] border border-[#c7e2f2] text-[#0578b7] text-lg font-medium px-4 py-2 rounded-full mb-4">
-  <span class="w-2 h-2 bg-[#0578b7] rounded-full"></span>
-  Frontend Developer
- </span>
+  <section class="bg-[#f4fbff] py-16">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-10 items-center">
+      <div class="flex-1">
+        <span class="inline-flex items-center gap-2 bg-white border border-[#c7e2f2] text-[#0578b7] text-lg font-medium px-4 py-2 rounded-full mb-4">
+          <span class="w-2 h-2 bg-[#0578b7] rounded-full"></span>
+          Frontend Developer
+        </span>
 
         <h1 class="text-5xl font-bold leading-tight mb-4">
           Hi, I'm <span class="text-[#0578b7]">Latifa Alhassan</span>.<br/>
@@ -48,17 +47,17 @@
           I help small businesses and startups get a clean website that loads fast, looks great, and is easy to use.
         </p>
 
-      <div class="flex flex-wrap gap-4 mb-8">
-       <a href="#" class="inline-flex items-center bg-[#0578b7] text-[#fff] text-sm px-5 py-2.5 rounded-md hover:bg-blue-400">
-          View My Work
-         <span class="px-2 font-bold">&rarr;</span>
-       </a>
+        <div class="flex flex-wrap gap-4 mb-8">
+          <a href="#projects" class="inline-flex items-center bg-[#0578b7] text-white text-sm px-5 py-2.5 rounded-md hover:bg-[#046499]">
+            View My Work
+            <span class="px-2 font-bold">&rarr;</span>
+          </a>
 
-       <a href= "C:\Users\Owner\OneDrive\Desktop\أنظمة مضمنة\مضمنة 6.pdf" download="أنظمة مضمنة.pdf" class="inline-flex items-center gap-2 bg-[#fff] border border-[#0578b7] text-[#0578b7] text-sm px-5 py-2.5 rounded-md hover:bg-blue-200">
-         Download CV
-         <i class="fa-solid fa-download"></i>
-       </a>
-      </div>
+          <a href="cv.pdf" download="Latifa-Alhassan-CV.pdf" class="inline-flex items-center gap-2 bg-white border border-[#0578b7] text-[#0578b7] text-sm px-5 py-2.5 rounded-md hover:bg-blue-50">
+            Download CV
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
 
         <div class="flex gap-10">
           <div>
@@ -76,23 +75,23 @@
         </div>
       </div>
 
-      <div>
-        <img src="images/photo.jpg" />
+      <div class="shrink-0">
+        <img src="images/photo.jpg" alt="Latifa Alhassan" class="w-80 h-auto rounded-2xl object-cover block" />
       </div>
     </div>
   </section>
 
-  <section class="bg-[#fff] py-16 border-2 border-[#f4fbff] mr-20 ml-20 shadow-lg">
+  <section id="services" class="bg-white py-16 border-y border-[#f4fbff]">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center mb-10">
         <h2 class="text-5xl font-bold mb-2">What I Do</h2>
         <p class="text-[#3d5d7d] text-sm">Simple services that help you get online with a website you will love.</p>
       </div>
 
-      <div class="flex  gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="border border-[#c7e2f2] rounded-xl p-6">
           <div class="w-10 h-10 bg-[#d9f1fd] rounded-lg mb-4 flex items-center justify-center">
-            <img src="images/Icon Box.png">
+            <img src="images/Icon Box.png" alt="Web Design icon" class="w-6 h-6 object-contain" />
           </div>
           <h3 class="font-bold mb-2">Web Design</h3>
           <p class="text-sm text-[#3d5d7d]">I design clean and simple pages that are easy to read and easy to use.</p>
@@ -100,17 +99,15 @@
 
         <div class="border border-[#c7e2f2] rounded-xl p-6">
           <div class="w-10 h-10 bg-sky-100 rounded-lg mb-4 flex items-center justify-center">
-            <img src="images/Icon Box2.png">
-
-        </div>
+            <img src="images/Icon Box2.png" alt="Frontend Development icon" class="w-6 h-6 object-contain" />
+          </div>
           <h3 class="font-bold mb-2">Frontend Development</h3>
           <p class="text-sm text-[#3d5d7d]">I turn designs into real websites with HTML, CSS and JavaScript.</p>
         </div>
 
-        <div class="border border-[##c7e2f2] rounded-xl p-6">
+        <div class="border border-[#c7e2f2] rounded-xl p-6">
           <div class="w-10 h-10 bg-sky-100 rounded-lg mb-4 flex items-center justify-center">
-             <img src="images/Icon Box1.png">
-
+            <img src="images/Icon Box1.png" alt="Responsive Websites icon" class="w-6 h-6 object-contain" />
           </div>
           <h3 class="font-bold mb-2">Responsive Websites</h3>
           <p class="text-sm text-[#3d5d7d]">Your website looks good on big screens, laptops and phones.</p>
@@ -119,18 +116,18 @@
     </div>
   </section>
 
-  <section class="bg-[#d9f1fd] py-16 ml-20 mr-20 shadow-lg">
+  <section id="projects" class="bg-[#d9f1fd] py-16">
     <div class="max-w-6xl mx-auto px-6">
       <div class="flex items-center justify-between mb-8">
         <h2 class="text-5xl font-bold">My Recent Projects</h2>
-        <a class="border border-[#0578b7] text-[#0578b7] text-sm px-4 py-2 rounded-md hover:bg-blue-200">
+        <a href="#projects" class="border border-[#0578b7] text-[#0578b7] text-sm px-4 py-2 rounded-md hover:bg-blue-200">
           See All Projects <span>&rarr;</span>
         </a>
       </div>
 
-      <div class="flex gap-6">
-        <div class="bg-[#fff] border border-[#f4fbff] rounded-xl">
-          <img src="images/Browser Mockup.png" alt="Coffee Shop Website" class="w-full h-44 object-cover bg-sky-100" />
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
+          <img src="images/Browser Mockup.png" alt="Coffee Shop Website" class="w-full h-44 object-cover block" />
           <div class="p-5">
             <h3 class="font-bold mb-1">Coffee Shop Website</h3>
             <p class="text-xs text-[#3d5d7d] mb-3">A landing page for a local coffee shop with a menu, photos and opening hours.</p>
@@ -138,12 +135,12 @@
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
             </div>
-            <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
           </div>
         </div>
 
-        <div class="bg-[#fff] border border-[#f4fbff] rounded-xl">
-          <img src="images/Browser Mockup1.png" class="w-full h-44 object-cover bg-[#0578b7]" />
+        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
+          <img src="images/Browser Mockup1.png" alt="To-Do List App" class="w-full h-44 object-cover block" />
           <div class="p-5">
             <h3 class="font-bold mb-1">To-Do List App</h3>
             <p class="text-xs text-[#3d5d7d] mb-3">Add, delete and filter your tasks. The list is saved in the browser.</p>
@@ -152,12 +149,12 @@
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">JavaScript</span>
             </div>
-            <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
           </div>
         </div>
 
-        <div class="bg-[#fff] border border-[#f4fbff] rounded-xl">
-          <img src="images/Thumbnail.png" class="w-full h-44 object-cover bg-[#02112c]" />
+        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
+          <img src="images/Thumbnail.png" alt="Travel Blog" class="w-full h-44 object-cover block" />
           <div class="p-5">
             <h3 class="font-bold mb-1">Travel Blog</h3>
             <p class="text-xs text-[#3d5d7d] mb-3">A clean blog layout with post cards, categories and a search bar.</p>
@@ -165,47 +162,53 @@
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
               <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
             </div>
-            <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <footer  class="bg-[#02112c] text-[#ff] py-12 mr-20 ml-20 shadow-lg">
+  <footer id="contact" class="bg-[#02112c] text-white py-12">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="flex items-center justify-between pb-8 border-b border-slate-700">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-8 border-b border-slate-700">
         <div>
-          <h2 class="text-2xl font-bold mb-1 text-[#fff]">Have a project in mind?</h2>
+          <h2 class="text-2xl font-bold mb-1 text-white">Have a project in mind?</h2>
           <p class="text-sm text-[#c7e2f2]">Send me a message and let's build something great together.</p>
         </div>
-        <a href="mailto:hello@LatifaAlhassan.com" class="bg-[#fff] text-[#02112c] text-sm font-medium px-5 py-2.5 rounded-lg hover:bg-[#0578b7]">
-            <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:l.alhasan@devmmnd.com" class="bg-white text-[#02112c] text-sm font-medium px-5 py-2.5 rounded-lg hover:bg-[#0578b7] hover:text-white">
+          <i class="fa-solid fa-envelope"></i>
           l.alhasan@devmmnd.com
         </a>
       </div>
 
-      <div class="flex items-center justify-between py-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 py-6">
         <div class="flex items-center gap-2 font-bold">
-          <span class="w-8 h-8 bg-[#0578b7] text-[#fff] rounded-md flex items-center justify-center">L</span>
-          <span class=" text-[#fff] text-lg">Latifa Alhassan</span>
+          <span class="w-8 h-8 bg-[#0578b7] text-white rounded-md flex items-center justify-center">L</span>
+          <span class="text-white text-lg">Latifa Alhassan</span>
         </div>
 
         <nav class="flex gap-6 text-sm text-[#c7e2f2]">
-          <a href="#">Home</a>
-          <a href="#services">Services</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="#" class="hover:text-white">Home</a>
+          <a href="#services" class="hover:text-white">Services</a>
+          <a href="#projects" class="hover:text-white">Projects</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
         </nav>
 
-        <div class="flex gap-3 text-2xl text-[#c7e2f2]  ">
-          <a href="https://github.com/latifaalhassan690"><i class="fa-brands fa-github border border-bg-[#1B3F73] rounded-full w-10 h-10 pl-2 pt-2"></i></a>
-          <a href="https://www.linkedin.com/in/latifa-alhassan-56218538b/"><i class="fa-brands fa-linkedin-in border border-bg-[#1B3F73] rounded-full w-10 h-10 pl-2 pt-2"></i></a>
-          <a href="https://www.instagram.com/latifaalhassn444/"><i class="fa-brands fa-instagram border border-bg-[#1B3F73] rounded-full w-10 h-10 pl-2 pt-2"></i></a>
+        <div class="flex gap-3 text-xl text-[#c7e2f2]">
+          <a href="https://github.com/latifaalhassan690" class="w-10 h-10 rounded-full border border-[#1B3F73] flex items-center justify-center hover:text-white">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/latifa-alhassan-56218538b/" class="w-10 h-10 rounded-full border border-[#1B3F73] flex items-center justify-center hover:text-white">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/latifaalhassn444/" class="w-10 h-10 rounded-full border border-[#1B3F73] flex items-center justify-center hover:text-white">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
         </div>
       </div>
 
-      <p class="text-sm text-[#3d5d7d]"><span>&COPY;</span> 2026 Latifa Alhassan. All rights reserved.</p>
+      <p class="text-sm text-[#3d5d7d]">&copy; 2026 Latifa Alhassan. All rights reserved.</p>
     </div>
   </footer>
 
