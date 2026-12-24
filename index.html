@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;900&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/5cd3c2f996.js" crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/5cd3c2f996.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Portfolio</title>
 </head>
-<body class="bg-white text-slate-900 overflow-x-hidden mr-28 ml-28 shadow-xl">
+<body class="bg-white text-slate-900  w-full">
 
   <header class="bg-white border-b border-[#f4fbff] shadow-sm">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="px-6 py-4 flex items-center justify-between">
       <div class="flex items-center gap-2 text-2xl font-bold">
         <span class="w-8 h-8 bg-[#0578b7] text-white rounded-lg flex items-center justify-center">L</span>
         <span>Latifa Alhassan</span>
@@ -24,14 +25,14 @@
         <a href="#contact" class="hover:text-[#0578b7]">Contact</a>
       </nav>
 
-      <a href="#contact" class="bg-[#0578b7] text-white text-sm px-4 py-2 rounded-md hover:bg-[#046499]">
+      <a href="#" class="bg-[#0578b7] text-white text-sm px-4 py-2 rounded-md hover:bg-[#046499]">
         Contact Me
       </a>
     </div>
   </header>
 
   <section class="bg-[#f4fbff] py-16">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-10 items-center">
+    <div class="flex flex-col md:flex-row gap-10 items-center pt-[96px] pr-[120px] pb-[96px] pl-[120px]">
       <div class="flex-1">
         <span class="inline-flex items-center gap-2 bg-white border border-[#c7e2f2] text-[#0578b7] text-lg font-medium px-4 py-2 rounded-full mb-4">
           <span class="w-2 h-2 bg-[#0578b7] rounded-full"></span>
@@ -75,14 +76,19 @@
         </div>
       </div>
 
-      <div class="shrink-0">
-        <img src="images/photo.jpg" alt="Latifa Alhassan" class="w-80 h-auto rounded-2xl object-cover block" />
-      </div>
+          <div class="relative w-[400px] h-[440px]">
+             <div class="absolute mt-12 ml-12 w-full h-full bg-blue-100 rounded-2xl border-2 border-blue-200/50"></div>
+
+              <img 
+                 src="images/photo.jpg" 
+                 alt="Latifa Alhassan" 
+                 class="relative z-10 w-full h-full object-cover rounded-2xl shadow-lg"/>
+          </div>
     </div>
   </section>
 
   <section id="services" class="bg-white py-16 border-y border-[#f4fbff]">
-    <div class="max-w-6xl mx-auto px-6">
+    <div class=" pt-[96px] pr-[120px] pb-[96px] pl-[120px]">
       <div class="text-center mb-10">
         <h2 class="text-5xl font-bold mb-2">What I Do</h2>
         <p class="text-[#3d5d7d] text-sm">Simple services that help you get online with a website you will love.</p>
@@ -116,61 +122,69 @@
     </div>
   </section>
 
-  <section id="projects" class="bg-[#d9f1fd] py-16">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="flex items-center justify-between mb-8">
-        <h2 class="text-5xl font-bold">My Recent Projects</h2>
-        <a href="#projects" class="border border-[#0578b7] text-[#0578b7] text-sm px-4 py-2 rounded-md hover:bg-blue-200">
-          See All Projects <span>&rarr;</span>
-        </a>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
-          <img src="images/Browser Mockup.png" alt="Coffee Shop Website" class="w-full h-44 object-cover block" />
-          <div class="p-5">
-            <h3 class="font-bold mb-1">Coffee Shop Website</h3>
-            <p class="text-xs text-[#3d5d7d] mb-3">A landing page for a local coffee shop with a menu, photos and opening hours.</p>
-            <div class="flex gap-2 mb-4">
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
-            </div>
-            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
-          </div>
-        </div>
-
-        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
-          <img src="images/Browser Mockup1.png" alt="To-Do List App" class="w-full h-44 object-cover block" />
-          <div class="p-5">
-            <h3 class="font-bold mb-1">To-Do List App</h3>
-            <p class="text-xs text-[#3d5d7d] mb-3">Add, delete and filter your tasks. The list is saved in the browser.</p>
-            <div class="flex gap-2 mb-4">
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">JavaScript</span>
-            </div>
-            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
-          </div>
-        </div>
-
-        <div class="bg-white border border-[#f4fbff] rounded-xl overflow-hidden">
-          <img src="images/Thumbnail.png" alt="Travel Blog" class="w-full h-44 object-cover block" />
-          <div class="p-5">
-            <h3 class="font-bold mb-1">Travel Blog</h3>
-            <p class="text-xs text-[#3d5d7d] mb-3">A clean blog layout with post cards, categories and a search bar.</p>
-            <div class="flex gap-2 mb-4">
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
-              <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
-            </div>
-            <a id="projects" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
-          </div>
-        </div>
-      </div>
+ <section id="projects" class="bg-[#F4FBFF]">
+    <div class="max-w-[1440px] mx-auto pt-[96px] pr-[120px] pb-[96px] pl-[120px]">  
+    <div class="flex items-center justify-between mb-12">
+      <h2 class="text-5xl font-bold">My Recent Projects</h2>
+      <a href="#projects" class="border border-[#0578b7] text-[#0578b7] text-sm px-4 py-2 rounded-md hover:bg-blue-200">
+        See All Projects <span>&rarr;</span>
+      </a>
     </div>
-  </section>
 
-  <footer id="contact" class="bg-[#02112c] text-white py-12">
-    <div class="max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <div class="border bg-[#D9F1FD] border-[#dbe9f1] rounded-xl overflow-hidden shadow-lg flex flex-col">
+        <div class="mt-10 mx-2.5 mb-7 flex justify-center">
+          <img src="images/Browser Mockup.png" class="w-full" />
+        </div>
+        <div class="p-5 bg-white flex-1">
+          <h3 class="font-bold mb-1">Coffee Shop Website</h3>
+          <p class="text-xs text-[#3d5d7d] mb-3">A landing page for a local coffee shop with a menu, photos and opening hours.</p>
+          <div class="flex gap-2 mb-4">
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
+          </div>
+          <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="bg-[#0578B7] border border-[#dbe9f1] rounded-xl overflow-hidden shadow-lg flex flex-col">
+        <div class="mt-10 mx-2.5 mb-7 flex justify-center">
+          <img src="images/Browser Mockup1.png" class="w-full" />
+        </div>
+        <div class="p-5 bg-white flex-1">
+          <h3 class="font-bold mb-1">To-Do List App</h3>
+          <p class="text-xs text-[#3d5d7d] mb-3">Add, delete and filter your tasks. The list is saved in the browser.</p>
+          <div class="flex gap-2 mb-4">
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">JavaScript</span>
+          </div>
+          <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+        </div>
+      </div>
+
+      <div class="border border-[#dbe9f1] rounded-xl overflow-hidden bg-[#011755] shadow-lg flex flex-col">
+        <div class="mt-10 mx-2.5 mb-7 flex justify-center">
+          <img src="images/Browser Mockup.png" class="w-full" />
+        </div>
+        <div class="p-5 bg-white flex-1">
+          <h3 class="font-bold mb-1">Travel Blog</h3>
+          <p class="text-xs text-[#3d5d7d] mb-3">A clean blog layout with post cards, categories and a search bar.</p>
+          <div class="flex gap-2 mb-4">
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">HTML</span>
+            <span class="bg-[#d9f1fd] text-[#0578b7] text-xs px-2 py-1 rounded">CSS</span>
+          </div>
+          <a href="#" class="text-[#0578b7] text-xs font-medium">View Project <span>&rarr;</span></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <footer class="bg-[#02112C] text-white px-16 pb-3 pt-10 ">
+    <div class="mx-auto px-6">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 pb-8 border-b border-slate-700">
         <div>
           <h2 class="text-2xl font-bold mb-1 text-white">Have a project in mind?</h2>
@@ -190,9 +204,9 @@
 
         <nav class="flex gap-6 text-sm text-[#c7e2f2]">
           <a href="#" class="hover:text-white">Home</a>
-          <a href="#services" class="hover:text-white">Services</a>
-          <a href="#projects" class="hover:text-white">Projects</a>
-          <a href="#contact" class="hover:text-white">Contact</a>
+          <a href="#" class="hover:text-white">Services</a>
+          <a href="#" class="hover:text-white">Projects</a>
+          <a href="#" class="hover:text-white">Contact</a>
         </nav>
 
         <div class="flex gap-3 text-xl text-[#c7e2f2]">
@@ -207,8 +221,9 @@
           </a>
         </div>
       </div>
-
-      <p class="text-sm text-[#3d5d7d]">&copy; 2026 Latifa Alhassan. All rights reserved.</p>
+<div class="mb-4">
+  <p class="text-sm text-[#3d5d7d]">&copy; 2026 Latifa Alhassan. All rights reserved.</p>
+</div>
     </div>
   </footer>
 
